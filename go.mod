@@ -31,7 +31,7 @@ require (
 	github.com/DzananGanic/numericalgo v0.0.0-20170804125527-2b389385baf0 // indirect
 	github.com/Masterminds/goutils v1.1.1 // indirect
 	github.com/Masterminds/semver v1.5.0 // indirect
-	github.com/andybalholm/brotli v1.1.0 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/cenkalti/backoff/v4 v4.1.0 // indirect
 	github.com/cnkei/gospline v0.0.0-20191204072713-842a72f86331 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
